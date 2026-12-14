@@ -1,0 +1,22 @@
+déc. 14 12:15:44 n2 systemd[1]: keepalived.service - Keepalive Daemon (LVS and VRRP) was skipped because of an unmet condition check (ConditionFileNotEmpty=/etc/keepalived/keepalived.conf).
+déc. 14 12:17:05 n2 systemd[1]: Starting keepalived.service - Keepalive Daemon (LVS and VRRP)...
+déc. 14 12:17:06 n2 Keepalived[1561]: Starting Keepalived v2.2.7 (01/16,2022)
+déc. 14 12:17:06 n2 Keepalived[1561]: Running on Linux 6.1.0-58-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.194-1 (2026-12-07) (built for Linux 5.19.11)
+déc. 14 12:17:06 n2 Keepalived[1561]: Command line: '/usr/sbin/keepalived' '--dont-fork'
+déc. 14 12:17:06 n2 Keepalived[1561]: Configuration file /etc/keepalived/keepalived.conf
+déc. 14 12:17:06 n2 Keepalived[1561]: NOTICE: setting config option max_auto_priority should result in better keepalived performance
+déc. 14 12:17:06 n2 Keepalived[1561]: Starting VRRP child process, pid=1562
+déc. 14 12:17:06 n2 systemd[1]: keepalived.service: Got notification message from PID 1562, but reception only permitted for main PID 1561
+déc. 14 12:17:06 n2 Keepalived[1561]: Startup complete
+déc. 14 12:17:06 n2 systemd[1]: Started keepalived.service - Keepalive Daemon (LVS and VRRP).
+déc. 14 12:17:06 n2 Keepalived_vrrp[1562]: (VI_OREADE) Entering BACKUP STATE (init)
+déc. 14 12:17:06 n2 Keepalived_vrrp[1562]: VRRP_Script(chk_oreade) succeeded
+déc. 14 12:20:37 n2 Keepalived_vrrp[1562]: (VI_OREADE) received lower priority (90) advert from 192.168.56.11 - discarding
+déc. 14 12:20:38 n2 Keepalived_vrrp[1562]: (VI_OREADE) received lower priority (90) advert from 192.168.56.11 - discarding
+déc. 14 12:20:39 n2 Keepalived_vrrp[1562]: (VI_OREADE) received lower priority (90) advert from 192.168.56.11 - discarding
+déc. 14 12:20:40 n2 Keepalived_vrrp[1562]: (VI_OREADE) Entering MASTER STATE
+déc. 14 12:21:51 n2 Keepalived_vrrp[1562]: (VI_OREADE) Master received advert from 192.168.56.11 with higher priority 150, ours 100
+déc. 14 12:21:51 n2 Keepalived_vrrp[1562]: (VI_OREADE) Entering BACKUP STATE
+déc. 14 12:23:16 n2 Keepalived_vrrp[1562]: (VI_OREADE) Entering MASTER STATE
+déc. 14 12:24:39 n2 Keepalived_vrrp[1562]: (VI_OREADE) Master received advert from 192.168.56.11 with higher priority 150, ours 100
+déc. 14 12:24:39 n2 Keepalived_vrrp[1562]: (VI_OREADE) Entering BACKUP STATE

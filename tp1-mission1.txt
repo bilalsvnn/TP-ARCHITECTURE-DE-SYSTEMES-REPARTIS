@@ -1,0 +1,27 @@
+== Page de n1
+Servi par : <strong>n1</strong></p>
+== Page de n2
+Servi par : <strong>n2</strong></p>
+== Sante de n1
+HTTP/1.1 200 OK
+Server: nginx/1.22.1
+Date: Mon, 14 Dec 2026 11:13:35 GMT
+Content-Type: text/plain
+Content-Length: 3
+Connection: keep-alive
+X-Served-By: n1
+
+ok
+== Sante de n2
+HTTP/1.1 200 OK
+Server: nginx/1.22.1
+Date: Mon, 14 Dec 2026 11:13:35 GMT
+Content-Type: text/plain
+Content-Length: 3
+Connection: keep-alive
+X-Served-By: n2
+
+ok
+
+== Reponse : un client configure sur n1 est-il protege par n2 ?
+Non : le client est configuré sur l'adresse de publication de n1 (192.168.56.11), donc si n1 tombe, ses requêtes continuent d'aller vers cette adresse et restent sans réponse, même si n2 fonctionne.
