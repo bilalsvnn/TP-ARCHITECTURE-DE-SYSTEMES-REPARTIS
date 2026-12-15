@@ -1,0 +1,13 @@
+== oreade-adm
+   Name: base
+      Name: fin-TP1
+         Name: fin-TP2 *
+         Description: Fin du TP2 Pacemaker/Corosync
+== oreade-n1
+   Name: fin-TP1
+      Name: fin-TP2 *
+      Description: Fin du TP2 Pacemaker/Corosync
+== oreade-n2
+   Name: fin-TP1
+      Name: fin-TP2 *
+      Description: Fin du TP2 Pacemaker/Corosync
