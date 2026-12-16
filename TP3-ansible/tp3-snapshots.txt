@@ -1,16 +1,16 @@
 === oreade-adm
    Name: base (UUID: 4cc71106-5da1-428b-a7ee-e66360e6d9ff)
       Name: fin-TP1 (UUID: 8a064a54-b8d5-4319-91e2-1c8b535af813)
-         Name: fin-TP2 (UUID: 5422f602-97ab-4f9c-a239-d0ac4139e7c0) *
+         Name: fin-TP2 (UUID: 5422f602-97ab-4f9c-a239-d0ac4139e7c0)
          Description: Fin du TP2 Pacemaker/Corosync
-            Name: fin-TP3 (UUID: 7006db2c-a459-4ce8-b242-7c0c825f7d27)
-            Description: Fin TP3 Ansible
+            Name: fin-TP3 (UUID: 44365d73-86b7-482e-be67-e053226f6d12) *
+            Description: Fin TP3 Ansible (VM eteinte)
 === oreade-n1
    Name: fin-TP1 (UUID: 0b48fbd7-af54-442e-b109-9bf68c8534b4)
-      Name: fin-TP2 (UUID: c897eac9-cf40-421e-b70b-709610f1667a) *
+      Name: fin-TP2 (UUID: c897eac9-cf40-421e-b70b-709610f1667a)
       Description: Fin du TP2 Pacemaker/Corosync
-         Name: fin-TP3 (UUID: 3090f98a-931c-446f-92c2-19e38c1e82ea)
-         Description: Fin TP3 Ansible
+         Name: fin-TP3 (UUID: f1b8a08a-2e74-4452-9602-5e71e53dee84) *
+         Description: Fin TP3 Ansible (VM eteinte)
 === oreade-n2
    Name: fin-TP1 (UUID: f7350625-95ab-4ab5-b68a-9161de2ccff3)
       Name: fin-TP2 (UUID: 08401140-767c-4523-b6e2-7e1b75d53325)
